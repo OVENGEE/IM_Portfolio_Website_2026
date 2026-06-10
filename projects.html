@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Mpumelelo Radebe</title>
+
+    <!-- link to css files -->
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/projects.css">
+    <!-- fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+</head>
+<body>
+    
+    <!--js nav here-->
+    <header id = "nav-container"></header>
+
+    <main>
+       
+        <!-- 1. Page Header -->
+        <section class="page-header">
+        <div class="container">
+            <h1>Projects</h1>
+            <p class="page-header__sub">
+            A selection of work across web development, UI design, and digital
+            experiments.
+            </p>
+        </div>
+        </section>
+
+        <!-- 2. Filter Bar (filter.js attaches listeners here) -->
+        <section class="projects-filter reveal">
+        <div class="container">
+            <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn filter-btn--active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Development</button>
+            <button class="filter-btn" data-filter="QA">Testing & QA</button>
+            <button class="filter-btn" data-filter="game">Game Development</button>
+            </div>
+        </div>
+        </section>
+
+        <!-- 3. Project Card Grid (modal.js and filter.js both operate on these cards) -->
+        <section class="projects-grid-section reveal">
+        <div class="container">
+            <div class="project-grid" id="project-grid">
+
+            <!-- Card 1 -->
+            <article
+                class="project-card"
+                data-category="web"
+                data-modal-id="project-1"
+                tabindex="0"
+                role="button"
+                aria-label="View project: Portfolio Website"
+            >
+                <div class="project-card__thumb">
+                <img src="assets/projects/project1-thumb.png" alt="Portfolio Website screenshot" />
+                </div>
+                <div class="project-card__body">
+                <h3>Portfolio Website</h3>
+                <p>
+                    This portfolio, built from scratch with vanilla HTML, CSS,
+                    and JavaScript. Focused on performance, accessibility, and a
+                    minimal design system.
+                </p>
+                <div class="project-card__tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article
+                class="project-card"
+                data-category="QA"
+                data-modal-id="project-2"
+                tabindex="0"
+                role="button"
+                aria-label="View project: MorabarabaOnline"
+            >
+                <div class="project-card__thumb">
+                <img src="assets/projects/project2-thumb.png" alt="Morabaraba Online game screenshot" />
+                </div>
+                <div class="project-card__body">
+                <h3>Morabaraba Online</h3>
+                <p>
+                    A browser-based multiplayer adaptation of the traditional Southern
+                    African strategy game. I was responsible for the full testing and
+                    quality assurance process, writing over 80 automated tests using
+                    Jest across unit, integration, and regression levels.
+                </p>
+                <div class="project-card__tags">
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Jest</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">QA</span>
+                </div>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article
+                class="project-card"
+                data-category="game"
+                data-modal-id="project-3"
+                tabindex="0"
+                role="button"
+                aria-label="View project: Out of Site"
+            >
+                <div class="project-card__thumb">
+                    <img src="assets/projects/project3-thumb.png" alt="Out of Site stealth game screenshot" />
+                </div>
+
+                <div class="project-card__body">
+                    <h3>Out of Site</h3>
+
+                    <p>
+                        A Unity stealth game prototype exploring whether a complete stealth
+                        experience can exist without sound-based detection. Players rely on
+                        line-of-sight avoidance, X-Ray vision, key collection, and strategic
+                        movement through a compact multi-room environment.
+                    </p>
+
+                    <div class="project-card__tags">
+                        <span class="tag">Unity</span>
+                        <span class="tag">C#</span>
+                        <span class="tag">Game Design</span>
+                        <span class="tag">Stealth</span>
+                    </div>
+                </div>
+            </article>
+
+            </div>
+        </div>
+        </section>
+
+    </main>
+
+    <footer id="footer-container"></footer>
+
+    <!-- Modal overlay: modal.js controls this -->
+    <div id="modal-overlay" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Project detail">
+        <div class="modal">
+        <button class="modal__close" id="modal-close" aria-label="Close project detail">&times;</button>
+        <div class="modal__content" id="modal-content"></div>
+        </div>
+    </div>
+
+    <!-- Modal data: JS reads these to populate the modal -->
+    <script>
+        window.projectData = {
+        'project-1': {
+            title: 'Portfolio Website',
+            image: 'assets/projects/project1-thumb1.png',
+            description: `This portfolio was designed and built entirely in vanilla HTML, CSS, and JavaScript as part of the ABSA GenAI Graduate Programme application. The goal was to create a site that is minimal in design but rich in content, clean enough to let the work speak, rigorous enough to demonstrate technical competence. Key decisions included a strict 8px spacing system, a single lavender-navy colour family, and Georgia/Inter as a serif-sans pairing for clear typographic hierarchy.`,
+            tech: ['HTML5', 'CSS3', 'JavaScript (ES6+)', 'Git'],
+            live: '#',
+            github: 'https://github.com/OVENGEE/PortfolioWebsite'
+        },
+        'project-2': {
+            title: 'Morabaraba Online: QA & Testing',
+            image: 'assets/projects/project2-thumb2.png',
+            description: `Morabaraba Online is a real-time multiplayer browser game built on the traditional Southern African board game. The application was developed by a group using JavaScript, HTML, CSS, Node.js, Express, and Socket.io. My specific contribution was the full testing and quality assurance phase. I designed and implemented a structured multi-level testing strategy using Jest and jsdom, writing over 80 automated unit tests covering gameplay logic, authentication, navigation, notifications, chat systems, and UI interactions. I also wrote integration tests to verify communication between modules, regression tests to protect stability after changes, and documented a complete set of manual system test cases for real multiplayer scenarios. The testing process identified and helped resolve several defects including DOM environment issues, gameplay logic errors, and navigation inconsistencies.`,
+            tech: ['JavaScript', 'Jest', 'jsdom', 'Node.js', 'Socket.io', 'HTML', 'CSS'],
+            live: 'https://morabarabaonline.onrender.com/',
+            github: 'https://github.com/AltAwesome101/MorabarabaOnline'
+        },
+        'project-3': {
+            title: 'Out of Site',
+            image: 'assets/projects/project3-thumb3.png',
+            description: `Out of Site is a Unity-based stealth game prototype developed as part of an academic game design project. The project explored a central design question: can a complete stealth experience function without sound as a detection mechanic?
+                        Players navigate a compact multi-room environment guarded by enemies that rely exclusively on line-of-sight detection. To compensate for the absence of sound cues, I designed and implemented an X-Ray Vision system that temporarily reveals nearby guards through walls, encouraging observation, planning, and spatial awareness.
+                        The prototype also features multiple guard types with different movement speeds, a key-and-door progression system, collectible valuables, a star-rating performance system, visual detection feedback, and an interconnected level layout inspired by classic stealth games such as Assassin's Creed and Hitman 2: Silent Assassin.
+                        The project combined game design theory, iterative prototyping, user feedback considerations, and technical implementation within Unity to create a focused stealth experience built entirely around visual communication and player learning.`,
+            tech: ['Unity', 'C#', 'Game Design','Level Design', 'UI Design', 'Stealth Mechanics'],
+            live: '#',
+            github: 'https://github.com/OVENGEE/StealthGamePrototype'
+        },
+        };
+    </script>
+
+    <script src="js/nav.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/filter.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
+

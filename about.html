@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Mpumelelo Radebe</title>
+
+    <!-- link to css files -->
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/about.css">
+    <!-- fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+</head>
+<body>
+
+    <!--js nav here-->
+    <header id = "nav-container"></header>
+
+    <main>
+
+        <!-- 1. Profile Header -->
+        <section class="about-hero">
+        <div class="container about-hero__inner">
+            <img
+            src="assets/images/pfp.jpeg" 
+            alt="Mpumelelo Radebe"
+            class="about-hero__photo"
+            />
+            <div class="about-hero__text">
+            <h1>Mpumelelo Radebe</h1>
+            <p class="about-hero__role">Frontend Developer & UI Designer</p>
+            </div>
+        </div>
+        </section>
+
+         <!-- 2. Bio Section -->
+        <section class="about-bio reveal">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>
+            I am a frontend developer and UI designer based in Johannesburg,
+            currently completing my degree in Digital Arts at Wits. I build
+            clean, functional interfaces using vanilla HTML, CSS, and JavaScript,
+            with a strong focus on design systems and accessibility.
+            </p>
+            <p>
+            My interest sits at the intersection of design and technology. I
+            believe good interfaces are built on clear thinking, every element
+            should earn its place, every interaction should have a reason.
+            </p>
+            <p>
+            I am applying to the ABSA GenAI Graduate Programme to contribute to
+            meaningful digital products in the financial services space, where
+            precision and user trust are non-negotiable.
+            </p>
+        </div>
+        </section>
+
+        <!-- 3. Skills & Tools (accordion interaction via main.js) -->
+        <section class="about-skills reveal">
+        <div class="container">
+            <h2>Skills & Tools</h2>
+
+            <div class="accordion">
+
+            <div class="accordion__item">
+                <button class="accordion__trigger" aria-expanded="false">
+                Frontend Development
+                <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__panel" hidden>
+                <ul class="skills-list">
+                    <li>HTML5: semantic markup, accessibility</li>
+                    <li>CSS3: grid, flexbox, custom properties, animations</li>
+                    <li>JavaScript (ES6+): DOM manipulation, events, fetch API</li>
+                    <li>Responsive design: mobile-first, breakpoints</li>
+                </ul>
+                </div>
+            </div>
+
+            <div class="accordion__item">
+                <button class="accordion__trigger" aria-expanded="false">
+                UI & Design
+                <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__panel" hidden>
+                <ul class="skills-list">
+                    <li>Figma: wireframes, prototypes, design systems</li>
+                    <li>Typography & layout systems</li>
+                    <li>Colour theory & accessibility (WCAG 2.1 AA)</li>
+                    <li>Visual hierarchy & information architecture</li>
+                </ul>
+                </div>
+            </div>
+
+            <div class="accordion__item">
+                <button class="accordion__trigger" aria-expanded="false">
+                Tools & Workflow
+                <span class="accordion__icon" aria-hidden="true"></span>
+                </button>
+                <div class="accordion__panel" hidden>
+                <ul class="skills-list">
+                    <li>Git & GitHub: version control, public repos</li>
+                    <li>VS Code: extensions, debugging</li>
+                    <li>Chrome DevTools: layout inspection, JS debugging</li>
+                    <li>Netlify / GitHub Pages: static site deployment</li>
+                </ul>
+                </div>
+            </div>
+
+            </div>
+        </div>
+        </section>
+
+         <!-- 4. Education & Timeline -->
+        <section class="about-timeline reveal">
+        <div class="container">
+            <h2>Education & Experience</h2>
+
+            <ol class="timeline">
+
+            <li class="timeline__item">
+                <span class="timeline__year">2024 – present</span>
+                <div class="timeline__content">
+                <h3>BSc Digital Arts</h3>
+                <p>University of the Witwatersrand, Johannesburg</p>
+                <p>
+                    Specialising in game design, interactive media, frontend development,
+                    and digital design systems.
+                </p>
+                </div>
+            </li>
+
+            <li class="timeline__item">
+                <span class="timeline__year">2023</span>
+                <div class="timeline__content">
+                <h3>Mathematics Tutor</h3>
+                <p>Orange Farm Secondary School</p>
+                <p>
+                    Recieved a request from the school to assist students in topics where students most struggled.
+                </p>
+                </div>
+            </li>
+
+            <li class="timeline__item">
+                <span class="timeline__year">2022</span>
+                <div class="timeline__content">
+                <h3>Matric: National Senior Certificate</h3>
+                <p>Orange Farm Secondary School</p>
+                <p>
+                    Distinction pass. Mathematics, PhysicAL Sciences, Life Sciences, Geography.
+                </p>
+                </div>
+            </li>
+
+            </ol>
+        </div>
+        </section>
+
+         <!-- 5. CV Download -->
+        <section class="about-cv">
+            <div class="container">
+                <div class="about-cv__inner">
+                <p>Want the full picture?</p>
+                <a href="docs/CV.pdf" download class="btn btn--outline">Download CV</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="footer-container"></footer>
+
+    <script src="js/nav.js"></script>
+    <script src="js/main.js"></script>
+    
+</body>
+</html>

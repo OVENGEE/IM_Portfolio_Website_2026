@@ -1,0 +1,566 @@
+/*1.style*/
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500;600&display=swap');
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body
+{
+    background-color: #F5F3EE;
+    color: #2D2D2D;
+    font-family: 'Jost', sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+ 
+h1, h2, h3
+{
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-weight: 400;
+    color: #1A1A2E;
+    line-height: 1.2;
+}
+ 
+h1 { font-size: 2.8rem; }
+h2 { font-size: 1.9rem; }
+h3 { font-size: 1.2rem; }
+ 
+p
+{
+    color: #2D2D2D;
+}
+ 
+a
+{
+    color: #6C63A6;
+    text-decoration: none;
+}
+ 
+a:hover
+{
+    color: #4E477C;
+}
+
+/*profile name above photo */
+.about-hero__text h1
+{
+    font-size: 2.6rem;
+    margin-bottom: 0.4rem;
+}
+
+/*role line under name */
+.about-hero__role
+{
+    font-size: 1rem;
+    color: #6B6B6B;
+}
+
+/*bio section parag0raphs */
+.about-bio p
+{
+    color: #2D2D2D;
+    line-height: 1.8;
+    margin-bottom: 1rem;
+}
+
+.about-bio p:last-child
+{
+    margin-bottom: 0;
+}
+
+/*section heading style */
+.about-bio h2,
+.about-skills h2,
+.about-timeline h2
+{
+    margin-bottom: 1.5rem;
+    color: #1A1A2E;
+}
+
+/*accordion button text */
+.accordion__trigger
+{
+    font-family: 'Jost', sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    color: #1A1A2E;
+    text-align: left;
+}
+
+.accordion__trigger:hover
+{
+    color: #6C63A6;
+}
+
+/*skills list item text */
+.skills-list li
+{
+    font-size: 0.95rem;
+    color: #2D2D2D;
+}
+
+/*timeline year label */
+.timeline__year
+{
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    color: #6B6B6B;
+}
+
+/*timeline title */
+.timeline__content h3
+{
+    font-size: 1.1rem;
+    margin-bottom: 0.2rem;
+}
+
+/*timeline body text */
+.timeline__content p
+{
+    font-size: 0.9rem;
+    color: #6B6B6B;
+    margin-bottom: 0.3rem;
+}
+
+.timeline__content p:last-child
+{
+    color: #2D2D2D;
+    margin-bottom: 0;
+}
+
+/*CV strip text */
+.about-cv__inner p
+{
+    font-size: 1.1rem;
+    font-family: 'DM Serif Display', Georgia, serif;
+    color: #1A1A2E;
+}
+
+/*buttons */
+.btn
+{
+    font-family: 'Jost', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    text-decoration: none;
+    border-radius: 999px;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.btn--primary
+{
+    background-color: #6C63A6;
+    color: white;
+    border-color: #6C63A6;
+}
+
+.btn--primary:hover
+{
+    background-color: #4E477C;
+    border-color: #4E477C;
+    color: white;
+}
+
+.btn--outline
+{
+    background-color: transparent;
+    color: #6C63A6;
+    border-color: #6C63A6;
+}
+
+.btn--outline:hover
+{
+    background-color: #6C63A6;
+    color: white;
+}
+
+/*2.layout */
+
+/*push content below the fixed navbar */
+main
+{
+    padding-top: 68px;
+}
+ 
+/*shared container */
+.container
+{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+ 
+/*every section gets breathing room */
+section
+{
+    padding: 4rem 0;
+}
+ 
+/*thin line between sections */
+.about-bio,
+.about-skills,
+.about-timeline
+{
+    border-top: 1px solid #D8D4CC;
+}
+
+/*hero: photo left, text right */
+.about-hero
+{
+    padding: 4rem 0 2rem;
+    border-bottom: 1px solid #D8D4CC;
+}
+
+.about-hero__inner
+{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+/*profile photo */
+.about-hero__photo
+{
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 3px solid #D8D4CC;
+    background-color: #EDEAE3;
+}
+
+/*bio: single column, constrained width */
+.about-bio .container
+{
+    max-width: 720px;
+}
+
+/*skills: accordion takes full width */
+.about-skills .container
+{
+    max-width: 720px;
+}
+
+/*timeline */
+.timeline
+{
+    position: relative;
+    padding-left: 2rem;
+    margin-top: 1.5rem;
+    list-style: none;
+}
+
+/*vertical rule on the left */
+.timeline::before
+{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    bottom: 8px;
+    width: 1px;
+    background-color: #D8D4CC;
+}
+
+.timeline__item
+{
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 1.5rem;
+    padding-bottom: 2.5rem;
+    position: relative;
+}
+
+.timeline__item:last-child
+{
+    padding-bottom: 0;
+}
+
+/*dot on the rule */
+.timeline__item::before
+{
+    content: '';
+    position: absolute;
+    left: -2.4rem;
+    top: 8px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: #6C63A6;
+    border: 2px solid #F5F3EE;
+}
+
+/*CV Strip */
+.about-cv
+{
+    background-color: #EDEAE3;
+    border-top: 1px solid #D8D4CC;
+}
+
+.about-cv__inner
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding: 2.5rem;
+    border: 1px solid #D8D4CC;
+    border-radius: 12px;
+    background-color: white;
+}
+
+.about-cv__inner .btn
+{
+    padding: 0.7rem 1.8rem;
+    flex-shrink: 0;
+}
+
+/*3.components */
+
+/*accordion wrapper */
+.accordion
+{
+    border-top: 1px solid #D8D4CC;
+}
+
+.accordion__item
+{
+    border-bottom: 1px solid #D8D4CC;
+}
+
+/*the clickable button row */
+.accordion__trigger
+{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.1rem 0;
+    background: none;
+    border: none;
+    cursor: pointer;
+    gap: 1rem;
+}
+
+/*the + / - icon on the right */
+.accordion__icon
+{
+    display: block;
+    width: 18px;
+    height: 18px;
+    position: relative;
+    flex-shrink: 0;
+}
+
+/*horizontal bar — always visible */
+.accordion__icon::before
+{
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 1.5px;
+    background-color: #1A1A2E;
+    transform: translateY(-50%);
+}
+
+/*vertical bar — hidden when open */
+.accordion__icon::after
+{
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: 1.5px;
+    background-color: #1A1A2E;
+    transform: translateX(-50%);
+}
+
+/* when open — hide the vertical bar to show a minus */
+/* main.js sets aria-expanded="true" on the trigger when open */
+.accordion__trigger[aria-expanded="true"] .accordion__icon::after
+{
+    display: none;
+}
+
+/* panel content — hidden when closed */
+/* main.js toggles the [hidden] attribute */
+.accordion__panel
+{
+    padding-bottom: 1.5rem;
+}
+
+.accordion__panel[hidden]
+{
+    display: none;
+}
+
+/*skills bullet list inside the panel */
+.skills-list
+{
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skills-list li
+{
+    padding-left: 1.2rem;
+    position: relative;
+}
+
+/*purple dot bullet */
+.skills-list li::before
+{
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #6C63A6;
+}
+
+/*4.animation */
+
+/*buttons — lift on hover */
+.btn
+{
+    transition: background-color 0.2s ease, color 0.2s ease,
+                border-color 0.2s ease, transform 0.2s ease;
+}
+ 
+.btn:hover
+{
+    transform: translateY(-2px);
+}
+ 
+/*accordion trigger — colour fades on hover */
+.accordion__trigger
+{
+    transition: color 0.2s ease;
+}
+ 
+/*accordion panel — fades in when opened */
+/*main.js removes [hidden], then the animation plays */
+.accordion__panel:not([hidden])
+{
+    animation: panel-open 0.25s ease both;
+}
+ 
+@keyframes panel-open
+{
+    from
+    {
+        opacity: 0;
+        transform: translateY(-6px);
+    }
+    to
+    {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+ 
+/*CV strip items — subtle lift on hover */
+.about-cv__inner:hover
+{
+    box-shadow: 0 4px 16px rgba(26, 26, 46, 0.08);
+    transition: box-shadow 0.25s ease;
+}
+ 
+/*timeline dots — scale up on hover when item is hovered */
+.timeline__item:hover::before
+{
+    transform: scale(1.4);
+    transition: transform 0.2s ease;
+}
+ 
+.timeline__item::before
+{
+    transition: transform 0.2s ease;
+}
+ 
+/* Scroll reveal
+   main.js (IntersectionObserver) adds .reveal--visible */
+.reveal
+{
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+ 
+.reveal.reveal--visible
+{
+    opacity: 1;
+    transform: translateY(0);
+}
+ 
+ 
+/*tablet and mobile responsiveness */
+ 
+@media (max-width: 768px)
+{
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.6rem; }
+ 
+    .about-hero__inner
+    {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.2rem;
+    }
+ 
+    .timeline__item
+    {
+        grid-template-columns: 80px 1fr;
+        gap: 1rem;
+    }
+ 
+    .about-cv__inner
+    {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+ 
+    .about-cv__inner .btn
+    {
+        width: 100%;
+        text-align: center;
+    }
+}
+ 
+@media (max-width: 480px)
+{
+    .container { padding: 0 1rem; }
+    section { padding: 2.5rem 0; }
+ 
+    .about-hero__text h1 { font-size: 1.8rem; }
+ 
+    .timeline__item
+    {
+        grid-template-columns: 1fr;
+        gap: 0.3rem;
+    }
+ 
+    .timeline__year
+    {
+        font-size: 0.75rem;
+    }
+}

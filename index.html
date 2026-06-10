@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Mpumelelo Radebe</title>
+
+    <!-- link to css files -->
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/index.css">
+    <!-- fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+</head>
+<body>
+    
+    <!--js nav here-->
+    <header id = "nav-container"></header>
+
+    <main>
+        
+        <!--1. hero section-->
+        <section class="hero" id="hero">
+            <div class="container">
+                <h1 class="hero__name">Hey, Mpumelelo Radebe here</h1>
+                <p class="hero__role"> A Frontend Developer & UI Designer</p>
+                <a href="projects.html" class="btn btn--primary"> View My Work</a>
+            </div>
+        </section>
+
+        <!--2. brief intro-->
+        <section class="intro reveal" id="intro">
+        <div class="container">
+            <p class="intro__text">
+            Bringing out the best of myself in everything that I do.
+            Pursuing greatness out of every result.
+            Ensuring that the requirements are met.
+            </p>
+        </div>
+        </section>
+
+        <!-- 3. Featured Projects Preview (2 cards) -->
+        <!-- modal.js attaches click listeners to these cards -->
+        <section class="featured-projects reveal">
+        <div class="container">
+
+            <span class="section-label">Selected Work</span>
+            <h2>Featured Projects</h2>
+
+            <div class="project-grid project-grid--featured">
+
+            <!-- Card 1: Portfolio Website -->
+            <article
+                class="project-card"
+                data-modal-id="project-1"
+                tabindex="0"
+                role="button"
+                aria-label="View project: Portfolio Website"
+            >
+                <div class="project-card__thumb">
+                <img
+                    src="assets/projects/project1-thumb.png"
+                    alt="Portfolio website screenshot"
+                />
+                </div>
+                <div class="project-card__body">
+                <h3>Portfolio Website</h3>
+                <p>
+                    This portfolio, built from scratch with vanilla HTML, CSS,
+                    and JavaScript. Focused on performance, clean code structure,
+                    and a minimal design system.
+                </p>
+                <div class="project-card__tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+                </div>
+            </article>
+
+            <!-- Card 2: Morabaraba Online -->
+            <article
+                class="project-card"
+                data-modal-id="project-2"
+                tabindex="0"
+                role="button"
+                aria-label="View project: Morabaraba Online"
+            >
+                <div class="project-card__thumb">
+                <img
+                    src="assets/projects/project2-thumb.png"
+                    alt="Morabaraba Online game screenshot"
+                />
+                </div>
+                <div class="project-card__body">
+                <h3>Morabaraba Online</h3>
+                <p>
+                    QA and testing for a real-time multiplayer browser game.
+                    Over 80 automated Jest tests across unit, integration,
+                    and regression levels.
+                </p>
+                <div class="project-card__tags">
+                    <span class="tag">Jest</span>
+                    <span class="tag">Node.js</span>
+                    <span class="tag">QA</span>
+                </div>
+                </div>
+            </article>
+
+            </div>
+
+            
+            <a href="projects.html" class="btn btn--secondary">View All Projects</a>
+        </div>
+        </section>
+
+        <!-- 4. Skills Snapshot -->
+        <section class="skills-snapshot reveal" id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <ul class="skills-grid">
+            <li><img src="assets/icons/html.svg" alt="HTML" /><span>HTML</span></li>
+            <li><img src="assets/icons/css.svg" alt="CSS" /><span>CSS</span></li>
+            <li><img src="assets/icons/javascript-programming-language.svg" alt="JS" /><span>JAVASCRIPT</span></li>
+            <li><img src="assets/icons/node-js.svg" alt="node-js" /><span>NODE.JS</span></li>
+            <li><img src="assets/icons/jest-js.svg" alt="JEST" /><span>JEST</span></li>
+            <li><img src="assets/icons/c-sharp-programming-language.svg" alt="C#" /><span>C#</span></li>
+            </ul>
+        </div>
+        </section>
+
+        <!-- 5. CTA strip -->
+        <section class="cta-strip">
+        <div class="container">
+            <a href="projects.html" class="btn btn--primary">View My Work</a>
+            <a href="contact.html" class="btn btn--outline">Get in Touch</a>
+        </div>
+        </section>
+
+    </main>
+    
+    <!-- Footer: also injected by nav.js -->
+    <footer id="footer-container"></footer>
+
+    <!-- Modal overlay — hidden by default, modal.js controls visibility -->
+    <div id="modal-overlay" class="modal-overlay" aria-hidden="true">
+        <div class="modal" role="dialog">
+        <button class="modal__close" id="modal-close" aria-label="Close">&times;</button>
+        <div class="modal__content" id="modal-content"></div>
+        </div>
+    </div>
+
+    <!-- JS files: loaded at end of body -->
+    <script src="js/nav.js"></script>
+    <script src="js/modal.js"></script>
+    <script src="js/main.js"></script>
+    <!-- filter.js and form.js are NOT loaded here, they're only needed on projects.html and contact.html -->
+
+</body>
+</html>

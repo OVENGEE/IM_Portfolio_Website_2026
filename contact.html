@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Mpumelelo Radebe</title>
+
+    <!-- link to css files -->
+    <link rel="stylesheet" href="css/nav.css" />
+    <link rel="stylesheet" href="css/contact.css">
+    <!-- fonts-->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+</head>
+<body>
+
+    <!--js nav here-->
+    <header id = "nav-container"></header>
+    
+    <main>
+        <!-- 1. Page Header -->
+        <section class="page-header">
+            <div class="container">
+                <h1>Get in Touch</h1>
+                <p class="page-header__sub">
+                Whether you have a question, an opportunity, or just want to say
+                hello, I would love to hear from you.
+                </p>
+            </div>
+        </section>
+
+        <!-- 2. Contact Layout: form + direct info side by side on desktop -->
+        <section class="contact-section reveal">
+        <div class="container contact-section__inner">
+
+            <!-- Left: Contact Form (form.js handles validation) -->
+            <div class="contact-form-wrapper">
+                <h2>Send a Message</h2>
+
+                <div id="form-success" class="form-success" hidden>
+                    <p>Your message has been sent. I will get back to you shortly.</p>
+                </div>
+
+                <div id="form-error-summary" class="form-error-summary" hidden>
+                    <p>Please fix the errors below before submitting.</p>
+                </div>
+
+                <!-- Not a <form> with action, submission is handled by form.js -->
+                <div class="contact-form" id="contact-form" novalidate>
+
+                    <div class="form-group">
+                        <label for="name" class="form-label">Name</label>
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            class="form-input"
+                            placeholder="Your full name"
+                            autocomplete="name"
+                            aria-describedby="name-error"
+                        />
+                        <span class="form-error" id="name-error" role="alert" hidden></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email" class="form-label">Email</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            class="form-input"
+                            placeholder="your@email.com"
+                            autocomplete="email"
+                            aria-describedby="email-error"
+                        />
+                        <span class="form-error" id="email-error" role="alert" hidden></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            class="form-input form-textarea"
+                            placeholder="What would you like to discuss?"
+                            rows="6"
+                            aria-describedby="message-error"
+                        ></textarea>
+                        <span class="form-error" id="message-error" role="alert" hidden></span>
+                    </div>
+
+                    <button type="button" class="btn btn--primary" id="form-submit">
+                    Send Message
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right: Direct Contact Info -->
+            <div class="contact-info">
+                <h2>Direct Contact</h2>
+
+                <p class="contact-info__intro">
+                    Prefer to reach out directly? My inbox is always open.
+                </p>
+
+                <a href="mailto:2697421@students.wits.ac.za" class="contact-info__email">
+                    2697421@students.wits.ac.za
+                </a>
+
+                <div class="contact-info__social">
+                    <h3>Find me online</h3>
+                    <ul class="social-links">
+                    <li>
+                        <a href="https://github.com/OVENGEE" target="_blank" rel="noopener" class="social-link">
+                        GitHub
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://www.linkedin.com/in/mpumelelo-radebe-bb4371336/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BhZOuJBXZSjm689pvQp22BQ%3D%3D" target="_blank" rel="noopener" class="social-link">
+                        LinkedIn
+                        </a>
+                    </li>
+                    </ul>
+                </div>
+
+                <div class="contact-info__cv">
+                    <p>Need my full details?</p>
+                    <a href="docs/CV.pdf" download class="btn btn--outline">
+                    Download CV
+                    </a>
+                </div>
+            </div>
+
+        </div>
+        </section>
+
+    </main>
+
+    <footer id="footer-container"></footer>
+
+    <script src="js/nav.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/main.js"></script>
+
+
+</body>
+</html>

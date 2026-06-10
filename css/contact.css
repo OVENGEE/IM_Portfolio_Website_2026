@@ -1,0 +1,545 @@
+/*1.style */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Jost:wght@300;400;500;600&display=swap');
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body
+{
+    background-color: #F5F3EE;
+    color: #2D2D2D;
+    font-family: 'Jost', sans-serif;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+ 
+h1, h2, h3
+{
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-weight: 400;
+    color: #1A1A2E;
+    line-height: 1.2;
+}
+ 
+h1 { font-size: 2.8rem; }
+h2 { font-size: 1.7rem; }
+h3 { font-size: 1rem; }
+ 
+p
+{
+    color: #2D2D2D;
+}
+ 
+a
+{
+    color: #6C63A6;
+    text-decoration: none;
+}
+ 
+a:hover
+{
+    color: #4E477C;
+}
+
+/*page header */
+.page-header h1
+{
+    color: #1A1A2E;
+    margin-bottom: 0.6rem;
+}
+
+.page-header__sub
+{
+    font-size: 1rem;
+    color: #6B6B6B;
+}
+
+/*section headings inside the two columns */
+.contact-form-wrapper h2,
+.contact-info h2
+{
+    margin-bottom: 1.5rem;
+    color: #1A1A2E;
+}
+
+/*form labels */
+.form-label
+{
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    color: #1A1A2E;
+}
+
+/*input and textarea default text */
+.form-input
+{
+    font-family: 'Jost', sans-serif;
+    font-size: 0.95rem;
+    color: #2D2D2D;
+    background-color: white;
+    border: 1.5px solid #D8D4CC;
+    border-radius: 8px;
+}
+
+.form-input::placeholder
+{
+    color: #B0ACA4;
+}
+
+/*error message text under a field */
+/*form.js toggles [hidden] on these spans */
+.form-error
+{
+    font-size: 0.8rem;
+    color: #C0392B;
+}
+
+.form-error[hidden]
+{
+    display: none;
+}
+
+/*error summary at the top of the form */
+/*form.js toggles [hidden] on this div */
+.form-error-summary
+{
+    font-size: 0.85rem;
+    color: #C0392B;
+    background-color: rgba(192, 57, 43, 0.07);
+    border: 1px solid rgba(192, 57, 43, 0.2);
+    border-radius: 8px;
+}
+
+.form-error-summary[hidden]
+{
+    display: none;
+}
+
+.form-error-summary p
+{
+    color: #C0392B;
+}
+
+/*success message */
+/*form.js removes [hidden] on this div after submit */
+.form-success
+{
+    font-size: 0.95rem;
+    color: #2E7D5E;
+    background-color: rgba(46, 125, 94, 0.08);
+    border: 1px solid rgba(46, 125, 94, 0.25);
+    border-radius: 8px;
+}
+ 
+.form-success[hidden]
+{
+    display: none;
+}
+ 
+.form-success p
+{
+    color: #2E7D5E;
+}
+
+/*input validation states — form.js adds these classes */
+.form-input.input--error
+{
+    border-color: #C0392B;
+}
+ 
+.form-input.input--valid
+{
+    border-color: #2E7D5E;
+}
+
+/*intro text on the right column */
+.contact-info__intro
+{
+    color: #6B6B6B;
+    font-size: 0.95rem;
+}
+
+/*direct email link */
+.contact-info__email
+{
+    font-size: 1rem;
+    font-weight: 500;
+    color: #6C63A6;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    word-break: break-all;
+}
+
+.contact-info__email:hover
+{
+    color: #4E477C;
+}
+
+/*social section label */
+.contact-info__social h3
+{
+    font-family: 'Jost', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: #6B6B6B;
+}
+
+/*social link text */
+.social-link
+{
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #2D2D2D;
+    text-decoration: none;
+}
+
+.social-link:hover
+{
+    color: #6C63A6;
+}
+
+/*CV section small label */
+.contact-info__cv p
+{
+    font-size: 0.85rem;
+    color: #6B6B6B;
+}
+
+/*buttons */
+.btn
+{
+    font-family: 'Jost', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.03em;
+    text-decoration: none;
+    border-radius: 999px;
+    border: 2px solid transparent;
+    cursor: pointer;
+}
+
+.btn--primary
+{
+    background-color: #6C63A6;
+    color: white;
+    border-color: #6C63A6;
+}
+
+.btn--primary:hover
+{
+    background-color: #4E477C;
+    border-color: #4E477C;
+    color: white;
+}
+
+.btn--outline
+{
+    background-color: transparent;
+    color: #6C63A6;
+    border-color: #6C63A6;
+}
+
+.btn--outline:hover
+{
+    background-color: #6C63A6;
+    color: white;
+}
+
+/*disabled state for submit button while sending */
+/*form.js sets disabled on the button during submission */
+.btn:disabled
+{
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/*2.layout*/
+
+/*push content below fixed navbar */
+main
+{
+    padding-top: 68px;
+}
+ 
+/*shared container */
+.container
+{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+ 
+/*page header */
+.page-header
+{
+    padding: 3.5rem 0 2rem;
+    border-bottom: 1px solid #D8D4CC;
+}
+
+/*contact section */
+.contact-section
+{
+    padding: 4rem 0 6rem;
+}
+
+/*two columns: form left, info right */
+.contact-section__inner
+{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: start;
+}
+
+/*form layout */
+.contact-form
+{
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+/*each label + input pair stacks vertically */
+.form-group
+{
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+/*inputs take full width of their column */
+.form-input
+{
+    width: 100%;
+    padding: 0.7rem 1rem;
+    outline: none;
+}
+
+/*textarea taller than a regular input */
+.form-textarea
+{
+    resize: vertical;
+    min-height: 140px;
+    line-height: 1.6;
+}
+
+/*error summary padding */
+.form-error-summary
+{
+    padding: 0.9rem 1.1rem;
+}
+
+/*success message padding */
+.form-success
+{
+    padding: 1.2rem 1.4rem;
+}
+
+/*submit button — left-aligned in the form */
+#form-submit
+{
+    align-self: flex-start;
+    padding: 0.7rem 2rem;
+}
+
+/*right column: contact info */
+.contact-info
+{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/*social links stacked vertically */
+.social-links
+{
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.contact-info__social h3
+{
+    margin-bottom: 0.8rem;
+}
+
+/*CV small text above the button */
+.contact-info__cv p
+{
+    margin-bottom: 0.6rem;
+}
+
+.contact-info__cv .btn
+{
+    padding: 0.6rem 1.6rem;
+    display: inline-block;
+}
+
+/*3.components */
+
+/*input focus ring — replaces browser default outline */
+.form-input:focus
+{
+    border-color: #6C63A6;
+    box-shadow: 0 0 0 3px rgba(108, 99, 166, 0.12);
+}
+
+/*error focus ring — shown when field is invalid and focused */
+.form-input.input--error:focus
+{
+    border-color: #C0392B;
+    box-shadow: 0 0 0 3px rgba(192, 57, 43, 0.1);
+}
+
+/*social link arrow indicator */
+.social-link
+{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+}
+
+/*arrow that appears on hover */
+.social-link::after
+{
+    content: '→';
+    font-size: 0.85rem;
+    opacity: 0;
+    transform: translateX(-4px);
+}
+
+.social-link:hover::after
+{
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/*direct email link underline animation */
+.contact-info__email
+{
+    display: inline-block;
+}
+ 
+/*4.animations */
+
+/*buttons — lift on hover */
+.btn
+{
+    transition: background-color 0.2s ease, color 0.2s ease,
+                border-color 0.2s ease, transform 0.2s ease;
+}
+ 
+.btn:hover:not(:disabled)
+{
+    transform: translateY(-2px);
+}
+ 
+/*inputs — border and shadow transition on focus */
+.form-input
+{
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+ 
+/*social link arrow — slides in on hover */
+.social-link::after
+{
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+/*social link colour fades */
+.social-link
+{
+    transition: color 0.2s ease;
+}
+
+/*email link colour fades */
+.contact-info__email
+{
+    transition: color 0.2s ease;
+}
+
+/*success message pops in when form.js removes [hidden] */
+.form-success:not([hidden])
+{
+    animation: success-pop 0.4s ease both;
+}
+
+@keyframes success-pop
+{
+    from
+    {
+        opacity: 0;
+        transform: scale(0.97) translateY(6px);
+    }
+    to
+    {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+/*scroll reveal — main.js adds .reveal--visible */
+.reveal
+{
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+ 
+.reveal.reveal--visible
+{
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/*table and mobile responsiveness */
+
+@media (max-width: 768px)
+{
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.5rem; }
+ 
+    /*stack form and info vertically */
+    .contact-section__inner
+    {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+ 
+    /*submit button full width on tablet */
+    #form-submit
+    {
+        align-self: stretch;
+        width: 100%;
+        text-align: center;
+    }
+}
+ 
+@media (max-width: 480px)
+{
+    .container { padding: 0 1rem; }
+ 
+    .page-header { padding: 2.5rem 0 1.5rem; }
+ 
+    .contact-section { padding: 2.5rem 0 4rem; }
+ 
+    .form-textarea { min-height: 120px; }
+ 
+    .contact-info__cv .btn
+    {
+        display: block;
+        text-align: center;
+    }
+}

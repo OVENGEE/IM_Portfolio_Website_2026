@@ -1,0 +1,245 @@
+/*1.style
+colour, font, visual appearance of nav elements
+*/
+
+.navbar
+{
+    background-color: #F5F3EE;
+    border-bottom: 1px solid #D8D4CC;
+}
+
+.nav__logo
+{
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+    color: #1A1A2E;
+    text-decoration: none;
+}
+
+.nav__logo:hover
+{
+    color: #6C63A6;
+}
+
+.nav__links a
+{
+    font-family: 'Jost', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: #6B6B6B;
+    text-decoration: none;
+}
+
+.nav__links a:hover
+{
+    color: #1A1A2E;
+}
+
+.nav__links a.nav__link--active
+{
+    color: #1A1A2E;
+    border-bottom: 2px solid #6C63A6;
+    padding-bottom: 2px;
+}
+
+.nav__hamburger
+{
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: none;
+}
+
+.nav__hamburger span
+{
+    display: block;
+    width: 24px;
+    height: 2px;
+    background-color: #1A1A2E;
+    margin: 5px 0;
+}
+
+/*2.layout
+size, position and arrangement of nav elements
+*/
+
+.navbar
+{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 68px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 2rem;
+    z-index: 100;
+}
+
+.nav__links
+{
+    display: flex;
+    align-items: center;
+    gap: 2.5rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/*3.Animation
+transitions on nav links and hambuger
+*/
+
+.nav__links a
+{
+    transition: color 0.2s ease;
+}
+ 
+.nav__hamburger span
+{
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Hamburger turns into an X when menu is open 
+nav.js sets aria-expanded="true" on the button when open 
+*/
+
+.nav__hamburger[aria-expanded="true"] span:nth-child(1)
+{
+    transform: translateY(7px) rotate(45deg);
+}
+
+.nav__hamburger[aria-expanded="true"] span:nth-child(2)
+{
+    opacity: 0;
+}
+
+.nav__hamburger[aria-expanded="true"] span:nth-child(3)
+{
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/*FOOTER-from nav.js into #footer-container
+
+1.style
+*/
+
+.site-footer
+{
+    background-color: #1A1A2E;
+    color: rgba(255, 255, 255, 0.6);
+}
+
+.footer__name
+{
+    font-family: 'DM Serif Display', Georgia, serif;
+    font-size: 1.3rem;
+    color: white;
+}
+
+.footer__links a
+{
+    font-family: 'Jost', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+}
+
+.footer__links a:hover
+{
+    color: white;
+}
+
+.footer__copy
+{
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.35);
+}
+
+/*2.layout
+*/
+
+.site-footer
+{
+    padding: 3rem 2rem;
+    margin-top: 5rem;
+    text-align: center;
+}
+
+.site-footer .footer-inner
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.footer__links
+{
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+/*animation 
+*/
+
+.footer__links a
+{
+    transition: color 0.2s ease;
+}
+
+/*Mobile Nav
+*/
+
+@media (max-width: 768px)
+{
+    .nav__hamburger
+    {
+        display: block;
+    }
+ 
+    .nav__links
+    {
+        position: fixed;
+        top: 68px;
+        left: 0;
+        right: 0;
+        background-color: #F5F3EE;
+        border-bottom: 1px solid #D8D4CC;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1.5rem 2rem;
+        gap: 1.2rem;
+ 
+        /* Hidden by default */
+        display: none;
+    }
+ 
+    /* nav.js adds this class when hamburger is clicked */
+    .nav__links.nav__links--open
+    {
+        display: flex;
+    }
+ 
+    .nav__links a
+    {
+        font-size: 1rem;
+    }
+ 
+    .footer__links
+    {
+        flex-direction: column;
+        gap: 0.75rem;
+        align-items: center;
+    }
+}
